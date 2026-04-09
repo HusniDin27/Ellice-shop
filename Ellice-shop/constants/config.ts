@@ -1,0 +1,51 @@
+export const config = {
+  appName: "Ellice-Shop",
+  version: "1.0.0",
+  defaultLang: "ru" as const,
+  defaultCurrency: "UZS",
+  currencies: [
+    {
+      code: "UZS",
+      symbol: "so'm",
+      name_ru: "Узбекский сум",
+      name_uz: "O'zbek so'mi",
+      rate: 1,
+    },
+    {
+      code: "USD",
+      symbol: "$",
+      name_ru: "Доллар США",
+      name_uz: "AQSH dollari",
+      rate: 12650,
+    },
+    {
+      code: "RUB",
+      symbol: "₽",
+      name_ru: "Российский рубль",
+      name_uz: "Rossiya rubli",
+      rate: 140,
+    },
+  ],
+  defaultCategories: [
+    { id: "shampoo", name_ru: "Шампуни", name_uz: "Shampunlar" },
+    { id: "conditioner", name_ru: "Кондиционеры", name_uz: "Konditsionerlar" },
+    { id: "mask", name_ru: "Маски для волос", name_uz: "Soch niqoblari" },
+    { id: "oil", name_ru: "Масла для волос", name_uz: "Soch moylari" },
+    { id: "styling", name_ru: "Стайлинг", name_uz: "Stayling" },
+    { id: "color", name_ru: "Краски для волос", name_uz: "Soch bo'yoqlari" },
+    {
+      id: "treatment",
+      name_ru: "Лечебные средства",
+      name_uz: "Davolash vositalari",
+    },
+    { id: "accessories", name_ru: "Аксессуары", name_uz: "Aksessuarlar" },
+  ],
+  units: [
+    { id: "pcs", name_ru: "шт", name_uz: "dona" },
+    { id: "ml", name_ru: "мл", name_uz: "ml" },
+    { id: "l", name_ru: "л", name_uz: "l" },
+    { id: "g", name_ru: "г", name_uz: "g" },
+    { id: "kg", name_ru: "кг", name_uz: "kg" },
+    { id: "set", name_ru: "набор", name_uz: "to'plam" },
+  ],
+};
